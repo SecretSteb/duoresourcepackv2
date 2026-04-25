@@ -1,0 +1,9 @@
+{
+    "pack": {
+        "pack_format": 40,
+        "supported_formats":[40,99],
+		"min_format":[40,0],
+		"max_format":[99,1],
+		"description": "MxSxC1 Custom Music & Sounds v6"
+	}
+}

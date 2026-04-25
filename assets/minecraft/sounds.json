@@ -1,0 +1,17 @@
+{
+	"chargebugle": {"sounds": [{"name": "custom/chargebugle","stream": "true"}]},
+	"retreatbugle": {"sounds": [{"name": "custom/retreatbugle","stream": "true"}]},
+	"playfulmassacre": {"sounds": [{"name": "custom/playfulmassacre","stream": "true"}]},
+	"purgesiren": {"sounds": [{"name": "custom/purgesiren","stream": "true"}]},
+	"playfulmassacrev2": {"sounds": [{"name": "custom/playfulmassacrev2","stream": "true"}]},
+	"voidsideswordfight": {"sounds": [{"name": "custom/voidsideswordfight","stream": "true"}]},
+	"alteredobsidian": {"sounds": [{"name": "custom/alteredobsidian","stream": "true"}]},
+	"playingwithfire": {"sounds": [{"name": "custom/playingwithfire","stream": "true"}]},
+	"battleunderabrokensky": {"sounds": [{"name": "custom/battleunderabrokensky","stream": "true"}]},
+	"chaosconstruct": {"sounds": [{"name": "custom/chaosconstruct","stream": "true"}]},
+	"decisivebattle": {"sounds": [{"name": "custom/decisivebattle","stream": "true"}]},
+	"mechanicalgod": {"sounds": [{"name": "custom/mechanicalgod","stream": "true"}]},
+	"vikinghorn": {"sounds": [{"name": "custom/vikinghorn","stream": "true"}]},
+	"mahito": {"sounds": [{"name": "custom/mahito","stream": "true"}]},
+	"orbitalcharge": {"sounds": [{"name": "custom/orbitalcharge","stream": "true"}]}
+}
